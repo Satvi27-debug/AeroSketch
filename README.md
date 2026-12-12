@@ -139,5 +139,4 @@ Contributions are welcome! To get started:
 
 1. Fork the repository and create a feature branch (`git checkout -b feature/your-feature`).
 2. Make your changes and verify them with `npm run build` and `npm test`.
-3. Commit using [Conventional Commits](https://www.conventionalcommits.org/) (e.g. `feat: add new brush tool`).
-4. Push your branch and open a pull request describing your changes.
+3. Push your branch and open a pull request describing your changes.

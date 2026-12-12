@@ -1,6 +1,24 @@
 # AeroSketch 3D
 
+![React](https://img.shields.io/badge/React-18.3-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-0.170-000000?logo=three.js&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-Tasks%20Vision-009688?logo=google&logoColor=white)
+
 **AeroSketch 3D** is a browser-based air-drawing and 3D extrusion studio. Track your hand in real time through your webcam using **MediaPipe Tasks Vision** (or draw with mouse and touch), sketch directly over your live camera feed, and convert 2D drawings into customizable, exportable 3D models powered by **Three.js**.
+
+---
+
+## Table of Contents
+
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Getting Started](#getting-started)
+- [Project Structure](#project-structure)
+- [Privacy & Limitations](#privacy--limitations)
+- [Contributing](#contributing)
 
 ---
 
@@ -112,3 +130,14 @@ AeroSketch/
 - **Privacy:** Webcam frames are processed locally in the browser. No video or image data is ever uploaded or stored on any server.
 - **Extrusion Pipeline:** 2D-to-3D conversion uses deterministic contour extraction and planar extrusion rather than AI single-view 3D reconstruction.
 - **First-Time Model Load:** MediaPipe loads its WASM runtime and hand landmark model from CDN on initial camera activation.
+
+---
+
+## Contributing
+
+Contributions are welcome! To get started:
+
+1. Fork the repository and create a feature branch (`git checkout -b feature/your-feature`).
+2. Make your changes and verify them with `npm run build` and `npm test`.
+3. Commit using [Conventional Commits](https://www.conventionalcommits.org/) (e.g. `feat: add new brush tool`).
+4. Push your branch and open a pull request describing your changes.
